@@ -16,6 +16,7 @@
 <img alt="C++17" src="https://img.shields.io/badge/C%2B%2B-17-00599c?style=for-the-badge&logo=cplusplus&logoColor=white">
 <a href="https://beamdown.sergiogimenez.com/reference/"><img alt="Markdown-driven" src="https://img.shields.io/badge/Markdown-driven-241f31?style=for-the-badge&logo=markdown&logoColor=white"></a>
 <a href="https://beamdown.sergiogimenez.com/agents/"><img alt="Agent skill included" src="https://img.shields.io/badge/agent%20skill-included-c64600?style=for-the-badge&logo=claude&logoColor=white"></a>
+<a href="https://ko-fi.com/sergiogimenez"><img alt="Buy me a coffee on Ko-fi" src="https://img.shields.io/badge/Ko--fi-buy%20me%20a%20coffee-FF6433?style=for-the-badge&logo=kofi&logoColor=white"></a>
 </p>
 
 A presentation app for GNOME. Your agent drafts the deck in Markdown, following your<br>
